@@ -50,7 +50,7 @@ Cypress.Commands.add('login', () => {
           body: {
             'YII_CSRF_TOKEN': csrfToken,
             'LoginForm[username]': 'orlando.junior@revendamais.com.br',
-            'LoginForm[password]': 'Loj@101010',
+            'LoginForm[password]': 'Orlando@1212',
           },
         }).then((res) => {
           expect(res.status).to.eq(200);

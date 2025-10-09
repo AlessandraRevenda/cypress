@@ -3,6 +3,7 @@ import { Home } from "./elements";
 
 Given("que eu acessei a página home", () => {
   // Executa antes de todos os testes
+  cy.login();
   cy.visit('/')
 });
 
@@ -40,7 +41,7 @@ Given("que eu cliquei no menu",  () => {
   });
 
   Given("eu clico em mês passado",  () => {
-    cy.get('.q-btn-group > :nth-child(2) > .q-btn__content > .block').click()
+    cy.get('.radio-quick-filter').contains('Mês passado').click()
   });
   
   Given("clico em aplicar filtro",  () => {
@@ -54,7 +55,7 @@ Given("que eu cliquei no menu",  () => {
 
   
   Given("eu clico em mês anterior",  () => {
-    cy.get(':nth-child(3) > .q-btn__content > .block').click()
+    cy.get('.radio-quick-filter').contains('Mês anterior').click()
   });
   
   Given("a página é carregada mostrando todas comissões do Financeiro do mês anterior",  () => {

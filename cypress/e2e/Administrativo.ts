@@ -52,7 +52,7 @@ Then("os componentes da página devem ser exibidos corretamente", () => {
   
 
   Given("deverei visualizar a listagem de acessórios",  () => {
-    cy.get('.table-subtitle-header').should('contain', 'Total de registros')
+    cy.get('.table-title-header').should('contain', 'Acessórios')
   });
 
 
@@ -198,7 +198,7 @@ Given("cliquei em Categoria Banners do site",  () => {
   
 
 Then("deverei visualizar a Categoria Banners do site", () => {
-  cy.get('#drawer-search > .q-drawer-container > .fullscreen').click()
+  cy.get('.table-title-header').click()
 });
 
 
@@ -209,7 +209,7 @@ Given("cliquei em Imagens Do Login",  () => {
 
 
 Then("deverei visualizar Imagens Do Login", () => {
-  cy.get('#drawer-search > .q-drawer-container > .fullscreen').click()
+  cy.get('.table-title-header').click()
 });
 
 
@@ -219,7 +219,7 @@ Given("cliquei em Selos para Veículos",  () => {
 
 
 Then("deverei visualizar Selos para Veículos", () => {
-  cy.get('#drawer-search > .q-drawer-container > .fullscreen').click()
+  cy.get('.table-title-header').click()
 });
 
 
@@ -262,7 +262,6 @@ Given("cliquei em Modelos",  () => {
 
 
 When("deverei visualizar os Modelos",  () => {
-  cy.get('#drawer-search > .q-drawer-container > .fullscreen').click()
   cy.get('.table-title-header').should('contain', 'Modelos')
 });
 
@@ -287,7 +286,6 @@ Given("cliquei em Modulos do Sistema",  () => {
 
 
 When("deverei visualizar os Modulos do Sistema",  () => {
-  cy.get('#drawer-search > .q-drawer-container > .fullscreen').click()
   cy.get('.table-title-header').should('exist')
 });
 
@@ -300,7 +298,6 @@ Given("cliquei em NF Carga Cfop",  () => {
 
 
  When("deverei visualizar (NF) Carga Cfop",  () => {
-  cy.get('#drawer-search > .q-drawer-container > .fullscreen').click()
   cy.get('.table-title-header').should('exist')
 });
 
@@ -312,7 +309,6 @@ Given("cliquei em NF Carga Cnae",  () => {
 
 
 When("deverei visualizar (NF) Carga Cnae",  () => {
-  cy.get('#drawer-search > .q-drawer-container > .fullscreen').click()
   cy.get('.table-title-header').should('exist')
 });
 
@@ -324,7 +320,6 @@ Given("cliquei em NF Carga Ncm",  () => {
 
 
 When("deverei visualizar NF Carga Ncm",  () => {
-  cy.get('#drawer-search > .q-drawer-container > .fullscreen').click()
   cy.get('.table-title-header').should('exist')
 });
 
@@ -336,7 +331,6 @@ Given("cliquei em NF Classificação Fiscal",  () => {
 
 
 When("deverei visualizar NF Classificação Fiscal",  () => {
-  cy.get('#drawer-search > .q-drawer-container > .fullscreen').click()
   cy.get('.table-title-header').should('exist')
 });
 
@@ -347,7 +341,6 @@ Given("cliquei em NF Config Fiscal Padrão",  () => {
 
 
 When("deverei visualizar NF Config Fiscal Padrão",  () => {
-  cy.get('#drawer-search > .q-drawer-container > .fullscreen').click()
   cy.get('.table-title-header').should('exist')
 });
 
@@ -358,7 +351,6 @@ Given("cliquei em NF Icms InterEstadual",  () => {
 
 
 When("deverei visualizar NF Icms InterEstadual",  () => {
-  cy.get('#drawer-search > .q-drawer-container > .fullscreen').click()
   cy.get('.table-title-header').should('exist')
 });
 

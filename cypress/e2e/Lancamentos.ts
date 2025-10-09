@@ -6,6 +6,7 @@ import { contains } from "cypress/types/jquery";
 
 Given("que eu acessei a página home", () => {
     // Executa antes de todos os testes
+    cy.login()
     cy.visit('/')
 });
 

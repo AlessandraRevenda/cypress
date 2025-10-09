@@ -56,7 +56,8 @@ Given("abre um modal contendo informações do cliente", () => {
 });
 
 Given("eu clico em arquivos do cliente", () => {
-  cy.get('.tabbable-custom > .nav > :nth-child(6) > a').click({ force: true })
+  cy.get('.tabbable-custom > .nav > :nth-child(6) > a').click()
+  cy.wait(5000);
 });
 
 Given("abre um modal para inserção de arquivos", () => {
@@ -99,6 +100,7 @@ Given("eu clico em doc", () => {
 
 
 Given("clico em arquivos", () => {
+  cy.wait(5000)
   cy.get('.accordion-toggle').first().click()
 });
 
@@ -143,7 +145,7 @@ Given("eu clico em enviar mais arquivos", () => {
 });
 
 Given("clico em arquivos do cliente", () => {
-  cy.get('.accordion-toggle').click({ force: true })
+  cy.get('.nav > .active > a').click()
   cy.get('.tabbable-custom > .nav > :nth-child(6) > a').click()
 });
 
@@ -157,6 +159,8 @@ Given("o arquivo é inserido é visualizado com sucesso", () => {
 
 
 Given("clico em renomear", () => {
+  cy.wait(5000)
+  cy.get('.accordion-toggle').click()
   cy.contains('a', 'Renomear').click()
 });
 
@@ -174,6 +178,7 @@ Given("o arquivo é renomeado com sucesso", () => {
 });
 
 Given("clico em excluir", () => {
+  cy.get('.accordion-toggle').click()
   cy.get('a[title="Excluir"').first().click()
 });
 
@@ -199,7 +204,7 @@ Given("clico em visualizar arquivo", () => {
 });
 
 Given("clico em renomear arquivo", () => {
-  cy.get('a[title="Renomear arquivo"]').click()
+  cy.get('a[title="Renomear arquivo"]').first().click()
 });
 
 Given("clico em salvando", () => {

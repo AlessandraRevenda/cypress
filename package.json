@@ -9,13 +9,21 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@badeball/cypress-cucumber-preprocessor": "^20.1.0",
-    "@cypress/webpack-preprocessor": "latest",
-    "cypress": "^13.15.0",
+    "@babel/core": "^7.28.4",
+    "@babel/preset-env": "^7.28.3",
+    "@badeball/cypress-cucumber-preprocessor": "^23.2.0",
+    "@cypress/webpack-preprocessor": "^6.0.0",
+    "babel-loader": "^10.0.0",
+    "buffer": "^6.0.3",
+    "crypto-browserify": "^3.12.1",
+    "cypress": "^14.5.4",
     "cypress-file-upload": "^5.0.8",
-    "ts-loader": "latest",
+    "process": "^0.11.10",
+    "stream-browserify": "^3.0.0",
+    "ts-loader": "^9.5.4",
     "typescript": "latest",
-    "webpack": "^5.76.2"
+    "webpack": "^5.101.3",
+    "webpack-dev-server": "^5.2.2"
   },
   "dependencies": {
     "@faker-js/faker": "^8.4.1"

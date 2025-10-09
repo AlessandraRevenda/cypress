@@ -37,7 +37,7 @@ Then("deverá aparecer a listagem do Financeiro", () => {
 });
 
 Given("eu clico no icone Saldo", () => {
-  cy.get(':nth-child(9) > #espande > :nth-child(11) > a').click()
+  cy.get(':nth-child(10) > #espande > :nth-child(11) > a').click()
   //cy.get(':nth-child(10) > #espande > :nth-child(11) > a')
 
 });
@@ -192,7 +192,7 @@ Then("deverá aparecer a listagem de Movimentação de Contas", () => {
 
 
 Given("eu clico em ações na listagem", () => {
-  cy.get('#MovimentacaoContas_extended_search').type('Antonio De Padua Andrade Junior')
+  cy.get('#MovimentacaoContas_extended_search').type('Teste')
   cy.get('a[class="btn blue"]').click()
   cy.wait(2000)
   cy.get(':nth-child(1) > [wrap="no-wrap"] > .btn-group > .btn').click()

@@ -7,7 +7,7 @@ import { CadastroDeProdutos } from "./elements";
 Given("que eu acessei a página home", () => {
   // Executa antes de todos os testes
   cy.login(); // <---
-  cy.visit('https://hml.revendamais.com.br/application/index.php/home/main');
+  cy.visit("/");
 });
 
 Then("os componentes da página devem ser exibidos corretamente", () => {

@@ -200,7 +200,8 @@ Given("eu clico em Financeiro",  () => {
 
 
 Given("depois em Comissões",  () => {
-  cy.get(':nth-child(9) > #espande > :nth-child(1) > a').click()
+  cy.wait(3000)
+  cy.get(':nth-child(10) > #espande > :nth-child(1) > a').click()
   });
   
 
@@ -209,7 +210,7 @@ Given("a página é carregada mostrando as comissões do Financeiro",  () => {
   });
 
 Given("eu clico em mês passado",  () => {
-    cy.get('.q-btn-group > :nth-child(2) > .q-btn__content > .block').click()
+    cy.get('.radio-quick-filter').contains('Mês passado').click()
   });
   
 Given("clico em aplicar filtro",  () => {
@@ -222,7 +223,7 @@ Given("a página é carregada mostrando todas comissões do Financeiro do mês p
   });
 
 Given("eu clico em mês anterior",  () => {
-    cy.get(':nth-child(3) > .q-btn__content > .block').click()
+    cy.get('.radio-quick-filter').contains('Mês anterior').click()
   });
   
 Given("a página é carregada mostrando todas comissões do Financeiro do mês anterior",  () => {

@@ -3,6 +3,7 @@ import { Veiculos } from "./elements";
 
 Given("que eu acessei a página home", () => {
     // Executa antes de todos os testes
+    cy.login() // Comando customizado para realizar o login
     cy.visit('/')
 });
 

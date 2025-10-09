@@ -3,12 +3,13 @@ import { Veiculos } from "./elements";
 import { faker, fakerID_ID } from '@faker-js/faker';
 import Gerar from './GeradorDados';
 
-Cypress.on('uncaught:exception', (err, runnable) => {
-  return false
-})
+//Cypress.on('uncaught:exception', (err, runnable) => {
+//  return false
+//})
 
 Given("que eu acessei a página home", () => {
     // Executa antes de todos os testes
+    cy.login();
     cy.visit('/')
   });
 
@@ -39,8 +40,8 @@ Given("que eu acessei a página home", () => {
 
 
   Given("seleciono 'Loja Car Exclusive'", () => {
-    cy.get('.open > .dropdown-menu > :nth-child(2) > a').click()
-    // cy.get('.open > .dropdown-menu > :nth-child(3) > a').click()
+    //cy.get('.open > .dropdown-menu > :nth-child(2) > a').click()
+    cy.get('.open > .dropdown-menu').contains('Loja Car Exclusive').click()
   });
 
   Given("clico em Situação", () => {
@@ -69,8 +70,9 @@ Given("abrir um modal Preencher Nota Fiscal", () => {
   });
 
   Given("eu clicar selecione", () => {
+    cy.wait(4000)
     cy.get('#nfe_tipo_gerar_nfe').select('Venda')
-    cy.wait(2000)
+    
   });
 
   Given("clicar em Preencher", () => {

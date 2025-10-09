@@ -35,6 +35,7 @@ const QuantidadePortas = '#Veiculos_veic_qtdportas';
 
 Given("que eu acessei a página home", () => {
   // Executa antes de todos os testes
+  cy.login();
   cy.visit('/')
 });
 

@@ -9,6 +9,7 @@ Cypress.on('uncaught:exception', (err, runnable) => {
 });
 
 Given("que eu acessei a página home", () => {
+    cy.login();
     cy.visit('/')
     });
 

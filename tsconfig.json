@@ -3,16 +3,18 @@
     "baseUrl": ".",
     "paths": {
       "@mycompany/helpers/waithelper": ["libs/waithelper/index.ts"]
-    }
+    },
+    "moduleResolution": "node",
+    "types": ["cypress", "node"],
+    "esModuleInterop": true
   },
   "ts-node": {
     "esm": true,
     "experimentalSpecifierResolution": "node"
   },
   "include": [
-    "**/*.ts", // Inclui todos os arquivos .ts
-    "cypress/support/*.ts" // Garante que os arquivos de suporte sejam incluídos
-    // Se você tiver um arquivo .d.ts separado para declarações, inclua-o também
-    // "cypress/support/index.d.ts"
+    "cypress.config.ts",
+    "cypress/support/*.ts",
+    "cypress/e2e/*.ts"
   ]
 }

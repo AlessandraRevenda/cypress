@@ -31,6 +31,7 @@ function numeroAleatorio(min: number, max: number): number {
 
 Given("que eu acessei a página home", () => {
     // Executa antes de todos os testes
+    cy.login()
     cy.visit('/')
 });
 

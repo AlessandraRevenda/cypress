@@ -9,6 +9,7 @@ Cypress.on('uncaught:exception', (err, runnable) => {
 
 Given("que eu acessei a página home", () => {
     // Executa antes de todos os testes
+    cy.login();
     cy.visit('/')
   });
 
@@ -49,6 +50,8 @@ Given("que eu acessei a página home", () => {
 Given("eu preencho as informações do destinatário", () => {
     cy.get('#NfeNota_nfe_pess_nome').click()
     cy.get('#NfeNota_nfe_pess_nome').type('Teste Automatizado da Silva Cypress')
+    cy.wait(5000)
+    cy.get('.ac_over').click()
     cy.get('#NfeNota_nfe_clie_cpf_cnpj').type(Gerar.CPF())
     cy.get('#NfeNota_nfe_clie_apelido_fantasia').type(Gerar.Nome())
     cy.get('#NfeNota_nfe_endr_cep_cli').type('21010101')
@@ -58,15 +61,15 @@ Given("eu preencho as informações do destinatário", () => {
     cy.get('#NfeNota_nfe_endr_complemento_cli').type('Número: 10 Fundos')
     cy.get('#NfeNota_nfe_esta_cod_cli').select('Rio Grande do Sul')
     cy.get('#NfeNota_nfe_cida_cod_cli').select(1)
-    cy.get('#NfeNota_nfe_pess_nome').type(Gerar.Nome())
-    cy.get(':nth-child(2) > .col-lg-6 > .input-group > .input-group-btn > .green').click()
+    //cy.get('#NfeNota_nfe_pess_nome').type(Gerar.Nome())
+    //cy.get(':nth-child(2) > .col-lg-6 > .input-group > .input-group-btn > .green').click()
 });
 
 Given("eu preencho os dados do produto", () => {
     cy.get('#btn-add-item-veiculo').click()
-    cy.wait(500)
-    cy.get('[data-top="1365.36105696875"]').click()
-    // cy.get('#NfeNotaitens_conf_fisc_id').select(1)
+    cy.wait(5000)
+    //cy.get('[data-top="1365.36105696875"]').click()
+    cy.get('#NfeNotaitens_conf_fisc_id').select(1)
     cy.get('#NfeNotaitens_marca_modelo').type('COMMANDER LIMITED T270 TURBO FLEX')
     cy.get('.ac_over').click()
     cy.get('#NfeNotaitens_nfe_item_veic_chassi').type('00000')
@@ -133,7 +136,7 @@ Then("a nova nota fiscal é visualizada com sucesso", () => {
 
 Given("eu preencho errado os dados do produto", () => {
   cy.get('#btn-add-item-veiculo').click()
-  cy.wait(500)
+  cy.wait(5000)
   cy.get('#NfeNotaitens_conf_fisc_id').select(1)
   cy.get('#NfeNotaitens_marca_modelo').type('COMMANDER LIMITED T270 TURBO FLEX')
   cy.get('.ac_over').click()
@@ -147,7 +150,7 @@ Given("eu preencho errado os dados do produto", () => {
   cy.get('#NfeNotaitens_nfe_item_usado').select('0')
   cy.get('#NfeVehicle_operation_type').select('1')
   cy.get('#NfeVehicle_color_code').type('0')
-  cy.get('#NfeNota_nfe_pess_nome').type('Cypress,')
+  //cy.get('#NfeNota_nfe_pess_nome').type('Cypress,')
   cy.get('#sendButtonItem').click()
 
 });

@@ -5,6 +5,7 @@ import Gerar from './GeradorDados';
 
 Given("que eu acessei a página home", () => {
   // Executa antes de todos os testes
+  cy.login();
   cy.visit('/')
 });
 

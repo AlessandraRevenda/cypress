@@ -2,6 +2,7 @@ import { Given, When, Then, Before } from "@badeball/cypress-cucumber-preprocess
 
 Given("que acessei o sistema", () => {
     // Executa antes de todos os testes
+    cy.login();
     cy.visit('/')
   });
   

@@ -19,7 +19,7 @@ Given("eu clico no ícone do menu",  () => {
     cy.wait(1000)
     cy.get('#filtro-nome').type('Estoque')
     //cy.get(':nth-child(6) > #espande > :nth-child(17) > a').click()
-    cy.get(':nth-child(7) > #espande > :nth-child(17) > a').click()
+    cy.get(':nth-child(8) > #espande > :nth-child(17) > a').click()
   });
 
   Given("clico em Vistoria",  () => {

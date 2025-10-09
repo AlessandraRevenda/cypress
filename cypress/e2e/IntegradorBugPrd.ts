@@ -8,7 +8,8 @@ Cypress.on('uncaught:exception', (err, runnable) => {
 
 Given("que eu acessei a tela de login", () => {
     // Executa antes de todos os testes
-    cy.visit("https://hml.revendamais.com.br/application/index.php/site/login/4")
+    cy.login()
+    cy.visit('/')
 });
 
 
